@@ -55,6 +55,10 @@ The installer flashes `firmware/tamapetchi-cyd.bin`, which is the `*.merged.bin`
 - Touch uses its own SPI bus (HSPI). On esp32 core 3.x, TFT_eSPI uses VSPI, and sharing that bus breaks touch.
 - If taps land on the wrong button, change the touch range in `displayLoop()` in `Display.ino`.
 
+## Support
+
+If you like TamaPetchi, you can [buy me a coffee](https://buymeacoffee.com/cyberxcyborg) ☕
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
