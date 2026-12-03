@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<title>ESP32 TamaPetchi</title>
+<defs><clipPath id="card"><rect x="1" y="1" width="1198" height="398" rx="24"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="1199" height="399" rx="24" fill="#141416" stroke="#26262a"/>
+<g font-family="Inter, system-ui, -apple-system, sans-serif">
+  <text x="72" y="196" font-size="67" font-weight="600" fill="#f4f4f5" letter-spacing="-1.3">TamaPetchi</text>
+  <text x="72" y="246" font-size="24" fill="#9a9aa2">A Berry pet that lives on your</text>
+  <text x="72" y="280" font-size="24" fill="#9a9aa2">ESP32 Cheap Yellow Display</text>
+</g>
+<g clip-path="url(#card)" font-family="Inter, system-ui, -apple-system, sans-serif">
+<rect x="568" y="30" width="212" height="294" rx="14" fill="#e8b923"/>
+<rect x="568" y="30" width="212" height="294" rx="14" fill="none" stroke="#c99a12" stroke-width="2"/>
+<circle cx="580" cy="42" r="5" fill="#141416"/><circle cx="768" cy="42" r="5" fill="#141416"/><circle cx="580" cy="312" r="5" fill="#141416"/><circle cx="768" cy="312" r="5" fill="#141416"/>
+<rect x="584" y="46" width="180" height="250" rx="4" fill="#0b0b0c"/>
+<rect x="590" y="52" width="168" height="224" fill="#000"/>
+<rect x="590" y="52" width="168" height="14" fill="#000080"/>
+<text x="594" y="62" font-size="8" fill="#fff">normal  age 2h</text>
+<g transform="translate(622 70)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa0c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa0g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa0r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa0s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa0b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa0s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa0c)">
+    <g filter="url(#fa0b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa0r)"/>
+    <rect width="100" height="100" fill="url(#fa0g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g><g class="eye" transform="translate(57 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g></g>
+</g>
+</svg></g>
+<rect x="634" y="193" width="120" height="6" fill="none" stroke="#555"/><rect x="635" y="194" width="100.3" height="4" fill="#ff9f43"/>
+<text x="593" y="199" font-size="7.5" fill="#fff">Hunger</text>
+<rect x="634" y="204" width="120" height="6" fill="none" stroke="#555"/><rect x="635" y="205" width="70.8" height="4" fill="#e056fd"/>
+<text x="593" y="210" font-size="7.5" fill="#fff">Happy</text>
+<rect x="634" y="215" width="120" height="6" fill="none" stroke="#555"/><rect x="635" y="216" width="118" height="4" fill="#2ecc71"/>
+<text x="593" y="221" font-size="7.5" fill="#fff">Health</text>
+<rect x="634" y="226" width="120" height="6" fill="none" stroke="#555"/><rect x="635" y="227" width="82.6" height="4" fill="#22d3ee"/>
+<text x="593" y="232" font-size="7.5" fill="#fff">Energy</text>
+<rect x="634" y="237" width="120" height="6" fill="none" stroke="#555"/><rect x="635" y="238" width="106.2" height="4" fill="#4f8cff"/>
+<text x="593" y="243" font-size="7.5" fill="#fff">Clean</text>
+<rect x="591" y="248" width="31.6" height="27" rx="4" fill="#008b8b"/>
+<text x="607.8" y="265" font-size="7.5" fill="#fff" text-anchor="middle">Feed</text>
+<rect x="624.6" y="248" width="31.6" height="27" rx="4" fill="#008b8b"/>
+<text x="641.4" y="265" font-size="7.5" fill="#fff" text-anchor="middle">Play</text>
+<rect x="658.2" y="248" width="31.6" height="27" rx="4" fill="#008b8b"/>
+<text x="675" y="265" font-size="7.5" fill="#fff" text-anchor="middle">Clean</text>
+<rect x="691.8" y="248" width="31.6" height="27" rx="4" fill="#008b8b"/>
+<text x="708.5999999999999" y="265" font-size="7.5" fill="#fff" text-anchor="middle">Sleep</text>
+<rect x="725.4" y="248" width="31.6" height="27" rx="4" fill="#008b8b"/>
+<text x="742.1999999999999" y="265" font-size="7.5" fill="#fff" text-anchor="middle">Heal</text>
+<rect x="658" y="316" width="32" height="10" rx="2" fill="#9aa0a6"/>
+<g transform="translate(850 30)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa1c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa1r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa1s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa1b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa1s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa1c)">
+    <g filter="url(#fa1b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa1r)"/>
+    <rect width="100" height="100" fill="url(#fa1g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><path d="M-3.6 1.8 Q0 -4.5 3.6 1.8" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g><g class="eye" transform="translate(57 48)"><path d="M-3.6 1.8 Q0 -4.5 3.6 1.8" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(978 30)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa2c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa2g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa2r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa2s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa2b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa2s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa2c)">
+    <g filter="url(#fa2b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa2r)"/>
+    <rect width="100" height="100" fill="url(#fa2g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g><g class="eye" transform="translate(57 48)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(1106 30)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa3c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa3g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa3r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa3s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa3b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa3s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa3c)">
+    <g filter="url(#fa3b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa3r)"/>
+    <rect width="100" height="100" fill="url(#fa3g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g><g class="eye" transform="translate(57 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(914 148)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa4c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa4g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa4r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa4s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa4b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa4s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa4c)">
+    <g filter="url(#fa4b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa4r)"/>
+    <rect width="100" height="100" fill="url(#fa4g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><path d="M-3.6 0 Q0 3.6 3.6 0" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g><g class="eye" transform="translate(57 48)"><path d="M-3.6 0 Q0 3.6 3.6 0" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(1042 148)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa5c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa5g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa5r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa5s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa5b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa5s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa5c)">
+    <g filter="url(#fa5b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa5r)"/>
+    <rect width="100" height="100" fill="url(#fa5g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><circle r="3.9600000000000004" fill="#fff"/><circle class="pupil" r="1.9800000000000002" fill="currentColor"/></g><g class="eye" transform="translate(57 48)"><circle r="3.9600000000000004" fill="#fff"/><circle class="pupil" r="1.9800000000000002" fill="currentColor"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(1170 148)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa6c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa6g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa6r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa6s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa6b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa6s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa6c)">
+    <g filter="url(#fa6b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa6r)"/>
+    <rect width="100" height="100" fill="url(#fa6g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><path d="M-3.6 1.8 Q0 -4.5 3.6 1.8" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g><g class="eye" transform="translate(57 48)"><path d="M-3.6 1.8 Q0 -4.5 3.6 1.8" fill="none" stroke="currentColor" stroke-width="1.9800000000000002" stroke-linecap="round"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(850 266)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa7c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa7g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa7r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa7s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa7b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa7s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa7c)">
+    <g filter="url(#fa7b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa7r)"/>
+    <rect width="100" height="100" fill="url(#fa7g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><circle r="2.52" fill="currentColor"/></g><g class="eye" transform="translate(57 48)"><circle r="2.52" fill="currentColor"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(978 266)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa8c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa8g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa8r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa8s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa8b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa8s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa8c)">
+    <g filter="url(#fa8b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa8r)"/>
+    <rect width="100" height="100" fill="url(#fa8g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g><g class="eye" transform="translate(57 48)"><ellipse rx="2.7" ry="3.9600000000000004" fill="currentColor"/><circle cx="-0.9" cy="-1.62" r="0.9900000000000001" fill="#fff"/></g></g>
+</g>
+</svg></g>
+<g transform="translate(1106 266)"><svg viewBox="0 0 100 100" width="104" height="104" role="img">
+<title>Berry</title>
+<defs>
+  <clipPath id="fa9c"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z"/></clipPath>
+  <linearGradient id="fa9g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa9r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa9s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa9b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa9s)"/>
+<g class="body">
+  <path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d"/>
+  <g clip-path="url(#fa9c)">
+    <g filter="url(#fa9b)"><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#fff" opacity="0.6"/><path d="M50 88 C30 80 14 62 16 42 C18 30 30 24 40 26 L36 14 L46 22 L50 10 L54 22 L64 14 L60 26 C70 24 82 30 84 42 C86 62 70 80 50 88 Z" fill="#ff1a4d" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa9r)"/>
+    <rect width="100" height="100" fill="url(#fa9g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(43 48)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g><g class="eye" transform="translate(57 48)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g></g>
+</g>
+</svg></g></g>
+</svg>

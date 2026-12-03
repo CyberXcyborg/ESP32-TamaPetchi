@@ -1,5 +1,7 @@
 # ESP32 TamaPetchi
 
+![TamaPetchi](banner.svg)
+
 A virtual pet for the **ESP32 Cheap Yellow Display** (CYD, ESP32-2432S028R).
 The pet is the Berry from [berry-bot-avatars](https://github.com/CyberXcyborg/berry-bot-avatars). It lives on the touchscreen and on a web page served by the ESP32.
 
