@@ -1,22 +1,2 @@
-# PlatformIO
-.pio/
-.pioenvs/
-.piolibdeps/
-
-# Build artifacts
-build/
-*.o
-*.elf
-*.bin
-*.map
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
 .DS_Store
-Thumbs.db
+build/
