@@ -37,6 +37,18 @@ void displaySetup() {
   spr.setSwapBytes(true);
 }
 
+void displayWifiSetup(const char* ap) {  // shown while the WiFi setup network is open
+  tft.fillScreen(TFT_BLACK);
+  tft.setTextColor(TFT_WHITE, TFT_BLACK);
+  tft.drawCentreString("WiFi setup", 120, 90, 4);
+  tft.drawCentreString("On your phone, join WiFi:", 120, 140, 2);
+  tft.setTextColor(TFT_YELLOW, TFT_BLACK);
+  tft.drawCentreString(ap, 120, 162, 2);
+  tft.setTextColor(TFT_WHITE, TFT_BLACK);
+  tft.drawCentreString("then pick your home WiFi", 120, 190, 2);
+  tft.drawCentreString("(or open 192.168.4.1)", 120, 210, 2);
+}
+
 void drawBar(int y, const char* label, int v, uint16_t color) {  // one 16 px row: label + bar
   tft.setTextColor(TFT_WHITE, TFT_BLACK);
   tft.drawString(label, 4, y, 2);

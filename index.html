@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TamaPetchi Installer</title>
+<meta name="description" content="Install TamaPetchi on an ESP32 Cheap Yellow Display from your browser.">
+<script type="module" src="https://unpkg.com/esp-web-tools@10.1.0/dist/web/install-button.js?module"></script>
+<style>
+  :root { --bg:#0e0e10; --card:#141416; --line:#26262a; --text:#f4f4f5; --dim:#9a9aa2; --berry:#ff1a4d; --yellow:#e8b923; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font:16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; padding:32px 16px 64px; }
+  main { max-width:760px; margin:0 auto; }
+  .banner { width:100%; height:auto; display:block; border-radius:24px; }
+  h2 { font-size:22px; font-weight:600; letter-spacing:-.3px; margin:44px 0 14px; }
+  p { color:var(--dim); }
+  .install { margin-top:28px; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px; }
+  .install h1 { font-size:28px; font-weight:600; letter-spacing:-.5px; margin-bottom:6px; }
+  esp-web-install-button { display:inline-block; margin-top:20px; }
+  .btn { font:inherit; font-weight:600; font-size:16px; color:#fff; background:var(--berry); border:0; border-radius:12px; padding:14px 26px; cursor:pointer; }
+  .btn:hover { filter:brightness(1.1); }
+  .warn { margin-top:16px; color:#ffb347; font-size:14px; }
+  ol { padding-left:0; list-style:none; counter-reset:s; display:grid; gap:12px; }
+  ol li { counter-increment:s; display:grid; grid-template-columns:32px 1fr; gap:12px; color:var(--dim); }
+  ol li::before { content:counter(s); width:28px; height:28px; border-radius:50%; background:var(--card); border:1px solid var(--line);
+                  color:var(--text); display:grid; place-items:center; font-size:14px; font-weight:600; }
+  b { color:var(--text); font-weight:600; }
+  code { font:14px ui-monospace, SFMono-Regular, Menlo, monospace; background:var(--card); border:1px solid var(--line); border-radius:6px; padding:1px 6px; color:var(--text); }
+  a { color:var(--text); }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); font-size:14px; color:var(--dim); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="banner" src="banner.svg" alt="TamaPetchi: a Berry pet on the ESP32 Cheap Yellow Display">
+
+  <section class="install">
+    <h1>Install on your CYD</h1>
+    <p>Plug your Cheap Yellow Display (ESP32-2432S028R) into this computer with a USB cable, then press the button. Nothing to download or set up.</p>
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate" class="btn">Install TamaPetchi</button>
+      <span slot="unsupported" class="warn">Your browser can't talk to USB devices. Open this page in <b>Chrome</b> or <b>Edge</b> on a computer.</span>
+      <span slot="not-allowed" class="warn">The installer needs a secure page (https). Open it from cyberxcyborg.github.io.</span>
+    </esp-web-install-button>
+  </section>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><span>Press <b>Install TamaPetchi</b> and pick the CYD's port. It's usually called <code>USB Serial</code>, <code>CH340</code> or <code>usbserial</code>.</span></li>
+    <li><span>Keep <b>Erase device</b> checked for a clean start, then confirm. Installing takes about a minute.</span></li>
+    <li><span>The CYD restarts and shows <b>WiFi setup</b>. On your phone, join the WiFi <code>TamaPetchi-Setup</code> and choose your home WiFi. If no page opens, go to <code>192.168.4.1</code>.</span></li>
+    <li><span>The CYD connects and the Berry appears. The IP address in the top bar opens the pet in any browser on the same WiFi.</span></li>
+  </ol>
+
+  <h2>If something doesn't work</h2>
+  <ol>
+    <li><span><b>No port shows up:</b> try another USB cable (some only charge). On Windows and older macOS you may need the <a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html">CH340 driver</a>.</span></li>
+    <li><span><b>Stuck at "Connecting":</b> hold the <b>BOOT</b> button on the back of the CYD while the install starts.</span></li>
+    <li><span><b>Touch is in the wrong place:</b> the touch range is set in <code>Display.ino</code>. See the <a href="https://github.com/CyberXcyborg/ESP32-TamaPetchi">source on GitHub</a>.</span></li>
+  </ol>
+
+  <footer>
+    <span>TamaPetchi · MIT license</span>
+    <span><a href="https://github.com/CyberXcyborg/ESP32-TamaPetchi">Source</a> · Berry from <a href="https://github.com/CyberXcyborg/berry-bot-avatars">berry-bot-avatars</a></span>
+  </footer>
+</main>
+</body>
+</html>

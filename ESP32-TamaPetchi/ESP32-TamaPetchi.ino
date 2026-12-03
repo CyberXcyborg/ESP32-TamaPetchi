@@ -2,10 +2,9 @@
 #include <WebServer.h>
 #include <ArduinoJson.h>
 #include <SPIFFS.h>
+#include <WiFiManager.h>
 
-// Replace with your network credentials
-const char* ssid = "YOUR_WIFI_NAME";
-const char* password = "YOUR_WIFI_PASSWORD";
+// WiFi is set up on the device: on first start it opens the "TamaPetchi-Setup" network (see setup()).
 
 // Web server
 WebServer server(80);
@@ -49,6 +48,7 @@ void feedPet();
 void sendJsonResponse(bool success, String message);
 void displaySetup();
 void displayLoop();
+void displayWifiSetup(const char* ap);
 
 void setup() {
   Serial.begin(115200);
@@ -60,12 +60,10 @@ void setup() {
     return;
   }
 
-  // Connect to WiFi
-  WiFi.begin(ssid, password);
-  while (WiFi.status() != WL_CONNECTED) {
-    delay(500);
-    Serial.print(".");
-  }
+  // Connect to saved WiFi, or open a setup network to choose one (saved for next boot).
+  WiFiManager wm;
+  wm.setAPCallback([](WiFiManager*) { displayWifiSetup("TamaPetchi-Setup"); });
+  while (!wm.autoConnect("TamaPetchi-Setup")) delay(1000);
 
   Serial.println("");
   Serial.print("Connected to WiFi. IP address: ");

@@ -10,27 +10,37 @@ The pet is the Berry from [berry-bot-avatars](https://github.com/CyberXcyborg/be
 - **Moods:** the Berry's eyes and movement follow its state (happy, sleepy, hungry, sick, dead), and Feed, Play, Clean and Heal each have their own animation.
 - **Saving:** the pet is saved to flash (SPIFFS), so it survives a restart.
 
-## What you need
+## Install from the browser
+
+Plug in the CYD and open **https://cyberxcyborg.github.io/ESP32-TamaPetchi/** in Chrome or Edge. Press **Install TamaPetchi** and that's it.
+
+## Build it yourself
+
+### What you need
 
 - ESP32 Cheap Yellow Display (ESP32-2432S028R)
 - Arduino IDE or `arduino-cli` with the **esp32** board package (tested with 3.3.x)
-- Libraries: **TFT_eSPI**, **XPT2046_Touchscreen**, **ArduinoJson**
+- Libraries: **TFT_eSPI**, **XPT2046_Touchscreen**, **ArduinoJson**, **WiFiManager** (tzapu)
 
 TFT_eSPI must be set up for the CYD. Use the `User_Setup.h` from
 [witnessmenow/ESP32-Cheap-Yellow-Display](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display/tree/main/DisplayConfig).
 
-## Setup
+### Setup
 
-1. Open `ESP32-TamaPetchi/ESP32-TamaPetchi.ino`.
-2. Put your WiFi name and password on lines 7–8.
-3. Select the board **ESP32 Dev Module** and upload.
+1. Open `ESP32-TamaPetchi/ESP32-TamaPetchi.ino`, select the board **ESP32 Dev Module** and upload.
    If the upload fails at a high speed, set the upload speed to 115200:
 
 ```bash
 arduino-cli compile --fqbn esp32:esp32:esp32:UploadSpeed=115200 -u -p <your-port> ESP32-TamaPetchi
 ```
 
-4. The CYD shows its IP address in the top bar. Open that address in a browser on the same WiFi.
+2. On first start the CYD shows **WiFi setup**. On your phone, join `TamaPetchi-Setup` and pick your WiFi (or open `192.168.4.1`). It's saved for next time.
+3. The CYD shows its IP address in the top bar. Open that address in a browser on the same WiFi.
+
+### Updating the web installer firmware
+
+The installer flashes `firmware/tamapetchi-cyd.bin`, which is the `*.merged.bin` from
+`arduino-cli compile --output-dir build ...` with the trailing empty flash trimmed off.
 
 ## Files
 
